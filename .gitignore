@@ -1,0 +1,15 @@
+# Ambiente e credenciais
+.env
+
+# Dependências e arquivos temporários
+vendor/
+node_modules/
+*.log
+*.cache
+
+# Arquivos do sistema operacional e IDE
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
